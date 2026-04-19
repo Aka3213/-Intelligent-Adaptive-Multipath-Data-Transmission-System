@@ -1,0 +1,6 @@
+logs/
+plots/
+__pycache__/
+*.pyc
+.vscode/
+.idea/

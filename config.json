@@ -1,0 +1,38 @@
+{
+  "paths": [
+    {
+      "id": 1,
+      "name": "Fiber-Optic",
+      "port": 8001,
+      "latency_ms": 10,
+      "bandwidth_kbps": 5000,
+      "loss_probability": 0.001,
+      "jitter_ms": 2
+    },
+    {
+      "id": 2,
+      "name": "5G-Mobile",
+      "port": 8002,
+      "latency_ms": 40,
+      "bandwidth_kbps": 2000,
+      "loss_probability": 0.01,
+      "jitter_ms": 10
+    },
+    {
+      "id": 3,
+      "name": "Satellite",
+      "port": 8003,
+      "latency_ms": 500,
+      "bandwidth_kbps": 500,
+      "loss_probability": 0.05,
+      "jitter_ms": 50
+    }
+  ],
+  "simulation": {
+    "total_chunks": 500,
+    "default_chunk_size": 1024,
+    "alpha": 0.5,
+    "beta": 0.3,
+    "gamma": 0.2
+  }
+}
